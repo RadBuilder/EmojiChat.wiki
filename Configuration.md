@@ -45,4 +45,5 @@ emojis:
 - "♜ :rook:"
 - "♝ :bishop:"
 - "♞ :knight: :horse:"
-- "♟ :pawn:"```
+- "♟ :pawn:"
+```
