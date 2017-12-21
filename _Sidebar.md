@@ -1,7 +1,7 @@
 [**Home**](https://github.com/RadBuilder/EmojiChat/wiki/Home)  
   
 **Configuration**  
-[Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis)
+[Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis)  
 [Commands](https://github.com/RadBuilder/EmojiChat/wiki/Commands)  
 [Permissions](https://github.com/RadBuilder/EmojiChat/wiki/Permissions)  
   
