@@ -136,10 +136,8 @@
 :jeans: `:jeans:`  
 :necktie: `:necktie:`  
 :dress: `:dress:`  
-:bikini: `:bikini:`  
 :kimono: `:kimono:`  
 :lipstick: `:lipstick:`  
-:kiss: `:kiss:`  
 :footprints: `:footprints:`  
 :high_heel: `:high_heel:`  
 :sandal: `:sandal:`  
