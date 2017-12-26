@@ -4,3 +4,4 @@
 | emojichat.help      | Allows you to use `/emojichat help`                                       | op       |
 | emojichat.see       | Allows you to use `/emojichat see` command, and download the ResourcePack | op       |
 | emojichat.list      | Allows you to use `/emojichat list`                                       | op       |
+| emojichat.updates   | Allows you to get join notifications when updates for EmojiChat are available | op   |
