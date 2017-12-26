@@ -4,6 +4,11 @@
 [Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis)  
 [Commands](https://github.com/RadBuilder/EmojiChat/wiki/Commands)  
 [Permissions](https://github.com/RadBuilder/EmojiChat/wiki/Permissions)  
+
+[**Hooks**](https://github.com/RadBuilder/EmojiChat/wiki/Hooks)  
+[DiscordSRV](https://github.com/RadBuilder/EmojiChat/wiki/DiscordSRV)  
+[MVdWPlaceholderAPI](https://github.com/RadBuilder/EmojiChat/wiki/MVdWPlaceholderAPI)  
+[PlaceholderAPI](https://github.com/RadBuilder/EmojiChat/wiki/PlaceholderAPI)  
   
 [![Build Status](https://travis-ci.org/RadBuilder/EmojiChat.svg?branch=master)](https://travis-ci.org/RadBuilder/EmojiChat)  
 [![version](https://img.shields.io/github/release/RadBuilder/EmojiChat.svg?colorB=1565C0)](https://github.com/RadBuilder/EmojiChat/releases/latest)  
