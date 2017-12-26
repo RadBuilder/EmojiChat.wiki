@@ -1,0 +1,1 @@
+EmojiChat hooks into [DiscordSRV](https://www.spigotmc.org/resources/discordsrv.18494/), allowing messages from Minecraft to be translated correctly onto Discord, and vice versa. No further setup for this is required.
