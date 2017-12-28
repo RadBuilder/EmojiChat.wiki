@@ -247,3 +247,80 @@
 :cactus: `:cactus:`  
 :christmas_tree: `:christmas_tree:`  
 :evergreen_tree: `:evergreen_tree:`  
+
+### v1.4 Emojis
+:deciduous_tree: `:deciduous_tree:`  
+:palm_tree: `:palm_tree:`  
+:seedling: `:seedling:`  
+:herb: `:herb:`  
+:shamrock: `:shamrock:`  
+:four_leaf_clover: `:four_leaf_clover:`  
+:bamboo: `:bamboo:`  
+:tanabata_tree: `:tanabata_tree:`  
+:leaves: `:leaves:`  
+:fallen_leaf: `:fallen_leaf:`  
+:maple_leaf: `:maple_leaf:`  
+:ear_of_rice: `:ear_of_rice:`  
+:hibiscus: `:hibiscus:`  
+:sunflower: `:sunflower:`  
+:rose: `:rose:`  
+:wilted_flower: `:wilted_flower:`  
+:tulip: `:tulip:`  
+:blossom: `:blossom:`  
+:cherry_blossom: `:cherry_blossom:`  
+:bouquet: `:bouquet:`  
+:mushroom: `:mushroom:`  
+:chestnut: `:chestnut:`  
+:jack_o_lantern: `:jack_o_lantern:`  
+:shell: `:shell:`  
+:spider_web: `:spider_web:`  
+:earth_americas: `:earth_americas:`  
+:earth_africa: `:earth_africa:`  
+:earth_asia: `:earth_asia:`  
+:full_moon: `:full_moon:`  
+:waning_gibbous_moon: `:waning_gibbous_moon:`  
+:last_quarter_moon: `:last_quarter_moon:`  
+:waning_crescent_moon: `:waning_crescent_moon:`  
+:new_moon: `:new_moon:`  
+:waxing_crescent_moon: `:waxing_crescent_moon:`  
+:first_quarter_moon: `:first_quarter_moon:`  
+:waxing_gibbous_moon: `:waxing_gibbous_moon:`  
+:new_moon_with_face: `:new_moon_with_face:`  
+:full_moon_with_face: `:full_moon_with_face:`  
+:first_quarter_moon_with_face: `:first_quarter_moon_with_face:`  
+:last_quarter_moon_with_face: `:last_quarter_moon_with_face:`  
+:sun_with_face: `:sun_with_face:`  
+:crescent_moon: `:crescent_moon:`  
+:star: `:star:`  
+:star2: `:star2:`  
+:dizzy: `:dizzy:`  
+:sparkles: `:sparkles:`  
+:comet: `:comet:`  
+:sunny: `:sunny:`  
+:sun_behind_small_cloud: `:sun_behind_small_cloud:`  
+:partly_sunny: `:partly_sunny:`  
+:sun_behind_large_cloud: `:sun_behind_large_cloud:`  
+:sun_behind_rain_cloud: `:sun_behind_rain_cloud:`  
+:cloud: `:cloud:`  
+:cloud_with_rain: `:cloud_with_rain:`  
+:cloud_with_lightning_and_rain: `:cloud_with_lightning_and_rain:`  
+:cloud_with_lightning: `:cloud_with_lightning:`  
+:zap: `:zap:`  
+:fire: `:fire:`  
+:boom: `:boom:`  
+:snowflake: `:snowflake:`  
+:cloud_with_snow: `:cloud_with_snow:`  
+:snowman: `:snowman:`  
+:snowman_with_snow: `:snowman_with_snow:`  
+:wind_face: `:wind_face:`  
+:dash: `:dash:`  
+:tornado: `:tornado:`  
+:fog: `:fog:`  
+:open_umbrella: `:open_umbrella:`  
+:umbrella: `:umbrella:`  
+:droplet: `:droplet:`  
+:fu: `:fu:`  (disabled by default)  
+:lips: `:lips:`  (disabled by default)  
+:tongue: `:tongue:`  (disabled by default)  
+:bikini: `:bikini:`  (disabled by default)  
+:kiss: `:kiss:`  (disabled by default)  
