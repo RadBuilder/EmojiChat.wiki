@@ -326,26 +326,26 @@
 :kiss: `:kiss:`  (disabled by default)  
 
 ### v1.5 Emojis
-:sweat_drops: `:sweat_drops:`  
+:sweat_drops: `:sweat_drops:`  (disabled by default)  
 :ocean: `:ocean:`  
 :green_apple: `:green_apple:`  
 :apple: `:apple:`  
 :pear: `:pear:`  
 :tangerine: `:tangerine:`  
 :lemon: `:lemon:`  
-:banana: `:banana:`  
+:banana: `:banana:`  (disabled by default)  
 :watermelon: `:watermelon:`  
 :grapes: `:grapes:`  
 :strawberry: `:strawberry:`  
 :melon: `:melon:`  
-:cherries: `:cherries:`  
-:peach: `:peach:`  
+:cherries: `:cherries:`  (disabled by default)  
+:peach: `:peach:`  (disabled by default)  
 :pineapple: `:pineapple:`  
 :kiwi_fruit: `:kiwi_fruit:`  
 :avocado: `:avocado:`  
-:tomato: `:tomato:`  
-:eggplant: `:eggplant:`  
-:cucumber: `:cucumber:`  
+:tomato: `:tomato:`  (disabled by default)  
+:eggplant: `:eggplant:`  (disabled by default)  
+:cucumber: `:cucumber:`  (disabled by default)  
 :carrot: `:carrot:`  
 :hot_pepper: `:hot_pepper:`  
 :potato: `:potato:`  
@@ -398,12 +398,12 @@
 :doughnut: `:doughnut:`  
 :cookie: `:cookie:`  
 :milk_glass: `:milk_glass:`  
-:beer: `:beer:`  
-:beers: `:beers:`  
-:clinking_glasses: `:clinking_glasses:`  
-:wine_glass: `:wine_glass:`  
-:tumbler_glass: `:tumbler_glass:`  
-:cocktail: `:cocktail:`  
+:beer: `:beer:`  (disabled by default)  
+:beers: `:beers:`  (disabled by default)  
+:clinking_glasses: `:clinking_glasses:`  (disabled by default)  
+:wine_glass: `:wine_glass:`  (disabled by default)  
+:tumbler_glass: `:tumbler_glass:`  (disabled by default)  
+:cocktail: `:cocktail:`  (disabled by default)  
 :tropical_drink: `:tropical_drink:`  
 :champagne: `:champagne:`  
 :sake: `:sake:`  
@@ -414,7 +414,7 @@
 :face_with_raised_eyebrow: `:face_with_raised_eyebrow:`  
 :shushing_face: `:shushing_face:`  
 :face_with_hand_over_mouth: `:face_with_hand_over_mouth:`  
-:face_with_symbols_over_mouth: `:face_with_symbols_over_mouth:`  
+:face_with_symbols_over_mouth: `:face_with_symbols_over_mouth:`  (disabled by default)  
 :star_struck: `:star_struck:`  
 :exploding_head: `:exploding_head:`  
-:face_vomiting: `:face_vomiting:`  
+:face_vomiting: `:face_vomiting:`  (disabled by default)  
