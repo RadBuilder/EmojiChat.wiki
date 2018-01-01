@@ -418,3 +418,30 @@
 :star_struck: `:star_struck:`  
 :exploding_head: `:exploding_head:`  
 :face_vomiting: `:face_vomiting:`  (disabled by default)  
+
+### v1.6 Emojis
+:soccer: `:soccer:`  
+:basketball: `:basketball:`  
+:football: `:football:`  
+:baseball: `:baseball:`  
+:tennis: `:tennis:`  
+:volleyball: `:volleyball:`  
+:rugby_football: `:rugby_football:`  
+:8ball: `:8ball:`  
+:golf: `:golf:`  
+:ping_pong: `:ping_pong:`  
+:badminton: `:badminton:`  
+:goal_net: `:goal_net:`  
+:ice_hockey: `:ice_hockey:`  
+:field_hockey: `:field_hockey:`  
+:cricket: `:cricket:`  
+:ice_skate: `:ice_skate:`  
+:bow_and_arrow: `:bow_and_arrow:`  
+:boxing_glove: `:boxing_glove:`  
+:martial_arts_uniform: `:martial_arts_uniform:`  
+:trophy: `:trophy:`  
+:medal_sports: `:medal_sports:`  
+:medal_military: `:medal_military:`  
+:1st_place_medal: `:1st_place_medal:`  
+:2nd_place_medal: `:2nd_place_medal:`  
+:3rd_place_medal: `:3rd_place_medal:`  
