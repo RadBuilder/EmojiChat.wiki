@@ -4,6 +4,7 @@
 [Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis)  
 [Commands](https://github.com/RadBuilder/EmojiChat/wiki/Commands)  
 [Permissions](https://github.com/RadBuilder/EmojiChat/wiki/Permissions)  
+[Resource Pack Information](https://github.com/RadBuilder/EmojiChat/wiki/Resource-Pack-Information)
 
 [**Hooks**](https://github.com/RadBuilder/EmojiChat/wiki/Hooks)  
 [DiscordSRV](https://github.com/RadBuilder/EmojiChat/wiki/DiscordSRV)  
