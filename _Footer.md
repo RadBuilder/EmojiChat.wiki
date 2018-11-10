@@ -1,1 +1,1 @@
-Copyright (c) 2017 RadBuilder • [License](https://github.com/RadBuilder/EmojiChat/blob/master/LICENSE.md) • [SpigotMC](https://www.spigotmc.org/resources/emojichat.50955/)
+Copyright (c) 2017-2018 RadBuilder • [License](https://github.com/RadBuilder/EmojiChat/blob/master/LICENSE.md) • [SpigotMC](https://www.spigotmc.org/resources/emojichat.50955/)
