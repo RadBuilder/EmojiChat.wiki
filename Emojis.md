@@ -1,3 +1,13 @@
+### Version Jump List
+- [v1.1 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v11-emojis)  
+- [v1.2 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v12-emojis)  
+- [v1.3 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v13-emojis)  
+- [v1.4 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v14-emojis)  
+- [v1.5 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v15-emojis)  
+- [v1.6 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v16-emojis)  
+- [v1.7 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v17-emojis)  
+- [v1.8 Emojis](https://github.com/RadBuilder/EmojiChat/wiki/Emojis#v18-emojis)  
+
 ### v1.1 Emojis
 :100: `:100:`  
 :1234: `:1234:`  
